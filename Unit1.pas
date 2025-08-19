@@ -85,8 +85,6 @@ begin
   // выполняем расчет.
   DoCalc(SavedText);
 
-  Sleep(1000);
-
 end;
 
 procedure TMainForm.DoCalc(const AData: string);
@@ -148,6 +146,9 @@ begin
 
   TaskFill.Start;
   TaskClear.Start;
+
+  Sleep(1000); // вместо ожидания потоков - фактические результаты расчета
+               // нам в этом примере не нужны
 
 end;
 
